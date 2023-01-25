@@ -8,7 +8,7 @@ import CollectionConfig from '../../../../smart-contract/config/CollectionConfig
 import NetworkConfigInterface from '../../../../smart-contract/lib/NetworkConfigInterface';
 import CollectionStatus from './CollectionStatus';
 import MintWidget from './MintWidget';
-import Presale from '../lib/Whitelist';
+import Presale from '../lib/Presale';
 import Whitelist from '../lib/Whitelist';
 import { toast } from 'react-toastify';
 

@@ -2,7 +2,7 @@ import presaleAddresses from '../../../../smart-contract/config/presale.json';
 import { MerkleTree } from 'merkletreejs';
 import keccak256 from 'keccak256';
 
-export default new class Whitelist {
+export default new class Presale {
   private merkleTree!: MerkleTree;
 
   private getMerkleTree(): MerkleTree

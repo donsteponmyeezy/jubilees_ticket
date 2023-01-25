@@ -10,7 +10,7 @@ import "erc721a/contracts/extensions/ERC721AQueryable.sol";
 import "../interfaces/ILayerZeroEndpoint.sol";
 import "../interfaces/ILayerZeroReceiver.sol";
 
-contract TicketClaim is ERC721AQueryable, Ownable, ReentrancyGuard, ILayerZeroReceiver {
+contract GoldenTicket is ERC721AQueryable, Ownable, ReentrancyGuard, ILayerZeroReceiver {
     
     using Strings for uint256;
 
