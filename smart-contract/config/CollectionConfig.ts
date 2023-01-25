@@ -11,7 +11,7 @@ const CollectionConfig: CollectionConfigInterface = {
   // yarn rename-contract NEW_CONTRACT_NAME
   // Please DO NOT change it manually!
   contractName: 'GoldenTicket',
-  tokenName: "GoldenTicket Ticket",
+  tokenName: "Golden Ticket",
   tokenSymbol: 'JUBI',
   hiddenMetadataUri: 'ipfs://QmXrs6zcagfkd9CzsL8LNazmeWYzvojXLFUNz8HzqZ6x85/hidden.json',
   maxSupply: 500,
@@ -27,7 +27,7 @@ const CollectionConfig: CollectionConfigInterface = {
     price: 0.00,
     maxMintAmountPerTx: 1,
   },
-  contractAddress: "0x16a9002F97c0B9838126a68709B2fD468bE0C57A",
+  contractAddress: "0x06b72eeD26Eb8975E0e118eca7535Dda06FD3E70",
   marketplaceIdentifier: 'jubilees-golden-ticket',
   marketplaceConfig: Marketplaces.openSea,
   whitelistAddresses,
